@@ -26,6 +26,10 @@ public class ConstructorInjectionDemo {
 			Employee emp5 = context.getBean("empBean5", Employee.class);
 			
 			emp5.displayCustomer();
+			
+			Employee emp6 = context.getBean("empBean6", Employee.class);
+			
+			emp6.show();
 		}
 
 	}

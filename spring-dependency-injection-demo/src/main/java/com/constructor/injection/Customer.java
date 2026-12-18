@@ -9,7 +9,10 @@ public class Customer {
 		this.custName = custName;
 		this.custAge = custAge;
 	}
+
 	void showCutomer() {
 		System.out.println(this.custName + " " + this.custAge);
 	}
+	
+	
 }

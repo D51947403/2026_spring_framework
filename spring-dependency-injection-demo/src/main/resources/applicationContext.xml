@@ -31,10 +31,24 @@
 		<constructor-arg index="0" ref="customerbean" />
 	</bean>
 
+	<!-- Constructor 6: Employee(int id, String name, Address address)  -->
+	<bean id="empBean6" class="com.constructor.injection.Employee">
+		<constructor-arg index="0" value="22" type="int"></constructor-arg>
+		<constructor-arg index="1" value="Ramlal"></constructor-arg>
+		<constructor-arg index="2" ref="addressBean" />
+	</bean>
+
 	<!-- Customer Bean -->
 	<bean id="customerbean" class="com.constructor.injection.Customer">
-	    <constructor-arg index="0" value="Mohan" type="java.lang.String"></constructor-arg>
+		<constructor-arg index="0" value="Mohan" type="java.lang.String"></constructor-arg>
 		<constructor-arg index="1" value="40" type="int"></constructor-arg>
+	</bean>
+
+	<!-- Address Bean -->
+	<bean id="addressBean" class="com.constructor.injection.Address">
+		<constructor-arg index="0" value="ghaziabad"></constructor-arg>
+		<constructor-arg index="1" value="UP"></constructor-arg>
+		<constructor-arg index="2" value="India"></constructor-arg>
 	</bean>
 
 
