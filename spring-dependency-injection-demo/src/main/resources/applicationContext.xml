@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+	<!-- Constructor 1: Employee()  -->
+	<bean id="empBean1" class="com.constructor.injection.Employee" />
+
+	<!-- Constructor 2: Employee(int id) -->
+	<bean id="empBean2" class="com.constructor.injection.Employee">
+		<constructor-arg index="0" value="10" type="int"></constructor-arg>
+	</bean>
+
+	<!-- Constructor 3: Employee(String name) -->
+	<bean id="empBean3" class="com.constructor.injection.Employee">
+		<constructor-arg index="0" value="Abhay" type="java.lang.String"></constructor-arg>
+	</bean>
+
+	<!-- Constructor 4: Employee(int id, String name) -->
+	<bean id="empBean4" class="com.constructor.injection.Employee">
+		<constructor-arg index="0" value="20" type="int"></constructor-arg>
+		<constructor-arg index="1" value="Rakesh" type="java.lang.String"></constructor-arg>
+	</bean>
+
+
+	<!-- Constructor 5: Employee(Customer customer) -->
+	<bean id="empBean5" class="com.constructor.injection.Employee">
+		<constructor-arg index="0" ref="customerbean" />
+	</bean>
+
+	<!-- Customer Bean -->
+	<bean id="customerbean" class="com.constructor.injection.Customer">
+	    <constructor-arg index="0" value="Mohan" type="java.lang.String"></constructor-arg>
+		<constructor-arg index="1" value="40" type="int"></constructor-arg>
+	</bean>
+
+
+</beans>
