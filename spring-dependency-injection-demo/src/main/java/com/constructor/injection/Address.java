@@ -12,7 +12,7 @@ public class Address {
 		this.country = country;
 	}
 
-	void showCutomer() {
+	void showAddress() {
 		System.out.println(this.city + " " + this.state+" "+this.country );
 	}
 }

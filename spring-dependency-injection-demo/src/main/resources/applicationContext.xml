@@ -16,13 +16,13 @@
 
 	<!-- Constructor 3: Employee(String name) -->
 	<bean id="empBean3" class="com.constructor.injection.Employee">
-		<constructor-arg index="0" value="Abhay" type="java.lang.String"></constructor-arg>
+		<constructor-arg  value="Abhay" type="java.lang.String"></constructor-arg>
 	</bean>
 
-	<!-- Constructor 4: Employee(int id, String name) -->
-	<bean id="empBean4" class="com.constructor.injection.Employee">
+	<!-- Constructor 4: Employee(int id, String name) --> 
+	<!--bean inheritance in spring xml file using parent attribute --> 
+	<bean id="empBean4" class="com.constructor.injection.Employee" parent="empBean3">
 		<constructor-arg index="0" value="20" type="int"></constructor-arg>
-		<constructor-arg index="1" value="Rakesh" type="java.lang.String"></constructor-arg>
 	</bean>
 
 
@@ -44,12 +44,16 @@
 		<constructor-arg index="1" value="40" type="int"></constructor-arg>
 	</bean>
 
-	<!-- Address Bean -->
-	<bean id="addressBean" class="com.constructor.injection.Address">
-		<constructor-arg index="0" value="ghaziabad"></constructor-arg>
-		<constructor-arg index="1" value="UP"></constructor-arg>
-		<constructor-arg index="2" value="India"></constructor-arg>
-	</bean>
+	<!-- Import address configuration -->
+	<import resource="beanConfig/address-beans.xml" />
 
+	<!-- Import question configuration -->
+	<import resource="question-beans.xml" />
+
+	<!-- Import question demo configuration -->
+	<import resource="questionDemo-beans.xml" />
+
+	<!-- Import answer configuration -->
+	<import resource="beanConfig/answer-beans.xml" />
 
 </beans>

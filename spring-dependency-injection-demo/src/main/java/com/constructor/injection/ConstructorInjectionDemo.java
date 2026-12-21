@@ -22,14 +22,23 @@ public class ConstructorInjectionDemo {
 			emp3.show();
 
 			emp4.show();
-			
+
 			Employee emp5 = context.getBean("empBean5", Employee.class);
-			
+
 			emp5.displayCustomer();
-			
+
 			Employee emp6 = context.getBean("empBean6", Employee.class);
-			
-			emp6.show();
+
+			emp6.displayAddress();
+
+			Question questionObj = context.getBean("questionBean", Question.class);
+
+			questionObj.displayInfo();
+
+			QuestionDemo questionDemoObj = context.getBean("questionDemoBean", QuestionDemo.class);
+
+			questionDemoObj.displayDemoInfo();
+
 		}
 
 	}
