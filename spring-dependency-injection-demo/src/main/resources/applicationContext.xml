@@ -55,5 +55,8 @@
 
 	<!-- Import answer configuration -->
 	<import resource="beanConfig/answer-beans.xml" />
+	
+	<!-- Import teacher configuration -->
+	<import resource="setterBeanConfig/teacher-beans.xml" />
 
 </beans>
